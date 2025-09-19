@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter V: Building a Full Site</title>
+</head>
+<body>
+    <h1>Chapter V: Building a Full Site (Multi-Page & Media)</h1>
+    <hr>
+    <p>A real website is more than just one page. It's a collection of pages linked together, often including images, audio, and video to make the content more engaging.</p>
+
+    <h3>Linking Between Pages (&lt;a&gt; tag)</h3>
+    <p>
+        The most important tag for building a multi-page site is the anchor tag: <b>&lt;a&gt;</b>. This tag creates a clickable link. The <code>href</code> attribute tells the browser which page to go to when the link is clicked. You've been using these links to navigate this whole guidebook!
+    </p>
+    <p>
+        Example of a link to the homepage:
+        <code>&lt;a href="index.html"&gt;Go to the Homepage&lt;/a&gt;</code>
+    </p>
+    <hr>
+    <h3>Adding Images, Audio, and Video (Media)</h3>
+    <p>You can easily add media to your webpages using special HTML tags.</p>
+
+    <h4>Adding an Image (&lt;img&gt;)</h4>
+    <p>The image tag is used to display a picture. The <code>src</code> attribute is the path to the image file, and the <code>alt</code> attribute is very important—it provides a text description for screen readers or if the image fails to load.</p>
+    <p><code>&lt;img src="images/cat.jpg" alt="A fluffy orange cat sitting in the sun."&gt;</code></p>
+    <img src="images/cat.jpg" alt="A fluffy orange cat sitting in the sun." width="300">
+
+    <h4>Adding Audio (&lt;audio&gt;)</h4>
+    <p>This tag lets you embed sound files. The <code>controls</code> attribute is necessary so that users can see and use the play/pause button and volume control.</p>
+    <p><code>&lt;audio src="media/song.mp3" controls&gt;&lt;/audio&gt;</code></p>
+    <audio src="media/song.mp3" controls></audio>
+    
+    <h4>Adding Video (&lt;video&gt;)</h4>
+    <p>This tag lets you embed video files. Just like with audio, you should always include the <code>controls</code> attribute so users can manage the playback.</p>
+    <p><code>&lt;video src="media/tutorial.mp4" controls width="400"&gt;&lt;/video&gt;</code></p>
+    <video src="media/tutorial.mp4" controls width="400"></video>
+    <hr>
+    <a href="index.html">Return to the Table of Contents</a>
+</body>
+</html>

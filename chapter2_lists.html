@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter II: Making Lists</title>
+</head>
+<body>
+    <h1>Chapter II: Making Lists (Ordered & Unordered)</h1>
+    <hr>
+    <p>Lists are a great way to organize information on your webpage. HTML gives you two main types of lists to work with.</p>
+
+    <h3>Unordered Lists (&lt;ul&gt;)</h3>
+    <p>Use this for a list of items where the order doesn't matter. It's perfect for a list of groceries or features. The browser will use bullet points by default.</p>
+    
+    <b>Live Preview:</b>
+    <ul>
+        <li>Milk</li>
+        <li>Bread</li>
+        <li>Cheese</li>
+    </ul>
+
+    <details>
+        <summary>Show the Source Code</summary>
+        <pre><code>&lt;ul&gt;
+    &lt;li&gt;Milk&lt;/li&gt;
+    &lt;li&gt;Bread&lt;/li&gt;
+    &lt;li&gt;Cheese&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+    </details>
+
+    <details>
+        <summary>See the Explanation</summary>
+        <p>The <b>&lt;ul&gt;</b> tag stands for "Unordered List." Each item in the list is created with an <b>&lt;li&gt;</b> tag, which stands for "List Item."</p>
+    </details>
+
+    <hr>
+
+    <h3>Ordered Lists (&lt;ol&gt;)</h3>
+    <p>Use this when the order of the items is important. It's great for instructions, recipes, or rankings. The browser will automatically number the items for you.</p>
+
+    <b>Live Preview:</b>
+    <ol>
+        <li>First, open the box.</li>
+        <li>Second, read the manual.</li>
+        <li>Third, begin assembly.</li>
+    </ol>
+    
+    <details>
+        <summary>Show the Source Code</summary>
+        <pre><code>&lt;ol&gt;
+    &lt;li&gt;First, open the box.&lt;/li&gt;
+    &lt;li&gt;Second, read the manual.&lt;/li&gt;
+    &lt;li&gt;Third, begin assembly.&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+    </details>
+
+    <details>
+        <summary>See the Explanation</summary>
+        <p>The <b>&lt;ol&gt;</b> tag stands for "Ordered List." Just like with unordered lists, you use the <b>&lt;li&gt;</b> tag for each item.</p>
+    </details>
+
+    <hr>
+
+    <h3>Nested Lists</h3>
+    <p>You can even put lists inside of other lists to create organized outlines or sub-categories.</p>
+
+    <b>Live Preview:</b>
+    <ul>
+        <li>Groceries
+            <ol>
+                <li>Milk</li>
+                <li>Eggs</li>
+            </ol>
+        </li>
+        <li>Hardware Store
+            <ol>
+                <li>Nails</li>
+                <li>Hammer</li>
+            </ol>
+        </li>
+    </ul>
+
+    <details>
+        <summary>Show the Source Code</summary>
+        <pre><code>&lt;ul&gt;
+    &lt;li&gt;Groceries
+        &lt;ol&gt;
+            &lt;li&gt;Milk&lt;/li&gt;
+            &lt;li&gt;Eggs&lt;/li&gt;
+        &lt;/ol&gt;
+    &lt;/li&gt;
+    &lt;li&gt;Hardware Store
+        &lt;ol&gt;
+            &lt;li&gt;Nails&lt;/li&gt;
+            &lt;li&gt;Hammer&lt;/li&gt;
+        &lt;/ol&gt;
+    &lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+    </details>
+
+    <details>
+        <summary>See the Explanation</summary>
+        <p>To nest a list, you simply place a new list (either <b>&lt;ul&gt;</b> or <b>&lt;ol&gt;</b>) inside an <b>&lt;li&gt;</b> tag of the main list.</p>
+    </details>
+    <hr>
+    <a href="index.html">Return to the Table of Contents</a>
+</body>
+</html>

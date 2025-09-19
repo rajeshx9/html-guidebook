@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter IV: HTML Forms</title>
+</head>
+<body>
+    <h1>Chapter IV: Collecting User Information (HTML Forms)</h1>
+    <hr>
+    <p>
+        Forms are used to collect information from your website's visitors. You see them everywhere, from contact pages to login screens and online surveys.
+    </p>
+
+    <form action="/submit-survey" method="post">
+        <fieldset>
+            <legend>Sample User Survey</legend>
+            <p>
+                <label for="userName">Please enter your name:</label><br>
+                <input type="text" id="userName" name="user_name">
+            </p>
+            <p>
+                What is your favorite color?<br>
+                <input type="radio" id="colorRed" name="color" value="red">
+                <label for="colorRed">Red</label><br>
+                <input type="radio" id="colorGreen" name="color" value="green">
+                <label for="colorGreen">Green</label><br>
+                <input type="radio" id="colorBlue" name="color" value="blue">
+                <label for="colorBlue">Blue</label><br>
+            </p>
+            <p>
+                Which pets do you own?<br>
+                <input type="checkbox" id="petDog" name="pets" value="dog">
+                <label for="petDog">Dog</label><br>
+                <input type="checkbox" id="petCat" name="pets" value="cat">
+                <label for="petCat">Cat</label><br>
+                <input type="checkbox" id="petFish" name="pets" value="fish">
+                <label for="petFish">Fish</label><br>
+            </p>
+            <p>
+                <label for="comments">Any additional comments?</label><br>
+                <textarea id="comments" name="user_comments" rows="5" cols="40"></textarea>
+            </p>
+            <button type="submit">Submit Survey</button>
+        </fieldset>
+    </form>
+
+    <h3>Important Note</h3>
+    <p>
+        While HTML creates the form itself, it cannot process the information the user enters. When a user clicks the "submit" button, the data needs to be sent to a server. This requires a "backend" language (like PHP, Python, or Node.js) to receive the data, process it, and maybe save it to a database.
+    </p>
+    <hr>
+    <a href="index.html">Return to the Table of Contents</a>
+</body>
+</html>
